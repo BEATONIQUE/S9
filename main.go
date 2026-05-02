@@ -13,7 +13,7 @@ const (
 )
 
 // generateRandomElements generates random elements.
-func generateRandomElements(size int) []int { // переделать под int32 (positive)
+func generateRandomElements(size int) []int {
 	if size <= 0 {
 		return []int{}
 	}
